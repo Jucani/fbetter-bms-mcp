@@ -1,18 +1,20 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "tech.fbetter/fbetter-bms-mcp",
-  "title": "fbetter-bms-mcp",
-  "description": "BMS MCP Skill",
-  "version": "1.0.1",
-  "websiteUrl": "https://github.com/Jucani/fbetter-bms-mcp",
+  "title": "Fbetter BMS Component Search",
+  "description": "Search two-wheeler and power-bank BMS parts, datasheets, and Fbetter company information.",
+  "version": "1.0.2",
+  "websiteUrl": "https://www.fbetter.tech/agents/guide/?lang=zh",
+  "icons": [
+    {
+      "src": "https://www.fbetter.tech/brand/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://fbetter.tech/mcp"
+      "url": "https://www.fbetter.tech/mcp"
     }
-  ],
-  "repository": {
-    "url": "https://github.com/Jucani/fbetter-bms-mcp",
-    "source": "github"
-  }
+  ]
 }
