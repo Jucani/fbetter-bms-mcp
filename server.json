@@ -3,7 +3,7 @@
   "name": "tech.fbetter/fbetter-bms-mcp",
   "title": "Fbetter BMS Component Search",
   "description": "Search two-wheeler and power-bank BMS parts, datasheets, and Fbetter company information.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://www.fbetter.tech/agents/guide/?lang=zh",
   "repository": {
     "url": "https://github.com/Jucani/fbetter-bms-mcp",
