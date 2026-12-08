@@ -16,8 +16,8 @@ BMS MCP Skill。把两轮车与移动电源 BMS 选型表接到支持远程 MCP 
 | --- | --- |
 | 名称 | tech.fbetter/fbetter-bms-mcp |
 | 标题 | fbetter-bms-mcp |
-| 版本 | 1.0.1 |
-| 地址 | https://fbetter.tech/mcp |
+| 版本 | 1.0.3 |
+| 地址 | https://www.fbetter.tech/mcp |
 | 传输 | streamable-http |
 
 选型型号来自《两轮车BMS器件选型表（含规格书）》。官网按产品线展示目录。询价通过电话或邮箱，没有公开的在线报价接口。
